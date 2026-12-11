@@ -8,3 +8,5 @@
 Plugin license / Plugin-Lizenz: [GPL v2 or later / GPL v2 oder höher](https://www.gnu.org/licenses/gpl-2.0.html).
 
 [Website EN](https://deckerwebplugins.com/en/plugins/builder-list-pages/) · [Website DE](https://deckerwebplugins.com/de/plugins/builder-list-pages/)
+
+[Newsletter EN](https://deckerwebplugins.com/newsletter/?source=builder-list-pages&platform=github&lang=en) · [Newsletter DE](https://deckerwebplugins.com/newsletter/?source=builder-list-pages&platform=github&lang=de)

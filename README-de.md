@@ -16,6 +16,7 @@
 
 - [Auf einen Blick](#auf-einen-blick)
 - [Installation und erster Filter](#installation-und-erster-filter)
+- [Plugin-Tour als Video](#plugin-tour-als-video)
 - [Builder und Erkennung](#builder-und-erkennung)
 - [Einstellungen](#einstellungen)
 - [Updates und Library](#updates-und-library)
@@ -58,6 +59,14 @@
 Klicke auf einen Builder über der Tabelle oder auf seinen Namen in einer Zeile. Im Beispiel bleiben die beiden Seiten mit Kadence-Blöcken sichtbar; eine davon enthält zusätzlich Spectra-Blöcke. **Alle** öffnet wieder die vollständige Liste.
 
 ![Nach Kadence Blocks gefilterte Seitenliste](https://raw.githubusercontent.com/deckerweb/builder-list-pages/main/docs/images/filter-de.png)
+
+## Plugin-Tour als Video
+
+[![Builder List Pages: Plugin-Tour auf YouTube ansehen](assets/video-preview.svg)](https://www.youtube.com/watch?v=vDrcRvNSg_A)
+
+Die Plugin-Tour zeigt, wie sich Builder-Inhalte in WordPress finden und filtern lassen. Das Video ist auf Englisch; deutsche Untertitel sind verfügbar.
+
+[Auf YouTube ansehen](https://www.youtube.com/watch?v=vDrcRvNSg_A) · [Player mit deutschen Untertiteln öffnen](https://www.youtube.com/embed/vDrcRvNSg_A?hl=de&cc_lang_pref=de&cc_load_policy=1)
 
 ## Builder und Erkennung
 
@@ -309,3 +318,5 @@ Unterstütze die Entwicklung über [Ko-fi](https://ko-fi.com/deckerweb), [Buy Me
 GPL v2 oder neuer. [Lizenz](LICENSE). Enthält deckerweb Plugin Library 1.3.0 und deckerweb Updater 2.4.0 von David Decker – DECKERWEB, beide unter GPL-2.0-or-later. Der gemeinsame Changelog-Renderer stammt aus [Advanced Scripts QuickNav](https://github.com/deckerweb/advanced-scripts-quicknav), `includes/deckerweb-changelog-v1.php`, vom selben Autor unter GPL-2.0-or-later. Premium-Code von Buildern oder Admin Cleaner wird nicht mitgeliefert.
 
 Banner und Icon verwenden native Vektorformen. Die Banner enthalten Inter-Schriftpfade, lineare Hintergrundverläufe und Transparenz; keine Rasterbilder, Live-Schriften, SVG-Filter oder externen Ressourcen. Icons verwenden native Formen und Vollfarben. PNGs werden aus denselben SVGs gerendert. Inter ist unter SIL Open Font License 1.1 kostenlos kommerziell nutzbar; die [Schriftlizenz](assets/Inter-OFL.txt) liegt ohne Fontdateien bei.
+
+[Newsletter abonnieren](https://deckerwebplugins.com/newsletter/?source=builder-list-pages&platform=github&lang=de)

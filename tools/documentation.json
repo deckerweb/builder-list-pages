@@ -911,5 +911,23 @@
     "de_formal": "Finden Sie Inhalte, die Sie mit Bricks, Elementor, Breakdance und vielen weiteren beliebten Page Buildern gestaltet haben. Auch blockbasierte Werkzeuge wie Kadence Blocks, Spectra und GenerateBlocks werden unterstützt – jeweils in Free und Pro. Dazu kommen Etch, GreenShift und Mosaic Builder mit direkt zugewiesenen Layouts. Globale Header, Footer und automatische Templates werden nicht pauschal jeder Seite zugerechnet.",
     "en": "Find content designed with Bricks, Elementor, Breakdance and many other popular page builders. Block-based tools such as Kadence Blocks, Spectra and GenerateBlocks are also supported, in both Free and Pro. Etch and GreenShift are supported too, along with directly assigned Mosaic Builder layouts. Global headers, footers and automatic templates are not automatically attributed to every page."
   },
-  "tested_up_to": "7.1"
+  "tested_up_to": "7.1",
+  "video_tour": {
+    "watch_url": "https://www.youtube.com/watch?v=vDrcRvNSg_A",
+    "german_player_url": "https://www.youtube.com/embed/vDrcRvNSg_A?hl=de&cc_lang_pref=de&cc_load_policy=1",
+    "preview": "assets/video-preview.svg",
+    "en": {
+      "heading": "Video walkthrough",
+      "alt": "Watch the Builder List Pages plugin tour on YouTube",
+      "description": "See how to find and filter your builder content in WordPress. The plugin tour is in English.",
+      "link": "Watch on YouTube"
+    },
+    "de": {
+      "heading": "Plugin-Tour als Video",
+      "alt": "Builder List Pages: Plugin-Tour auf YouTube ansehen",
+      "description": "Die Plugin-Tour zeigt, wie sich Builder-Inhalte in WordPress finden und filtern lassen. Das Video ist auf Englisch; deutsche Untertitel sind verfügbar.",
+      "link": "Auf YouTube ansehen",
+      "captions": "Player mit deutschen Untertiteln öffnen"
+    }
+  }
 }

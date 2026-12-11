@@ -33,6 +33,14 @@ Click a builder above the table or its name in a row. The example keeps the two 
 
 ![Page list filtered by Kadence Blocks](https://raw.githubusercontent.com/deckerweb/builder-list-pages/main/docs/images/filter-en.png)
 
+## Video walkthrough
+
+[![Watch the Builder List Pages plugin tour on YouTube](https://raw.githubusercontent.com/deckerweb/builder-list-pages/main/assets/video-preview.svg)](https://www.youtube.com/watch?v=vDrcRvNSg_A)
+
+See how to find and filter your builder content in WordPress. The plugin tour is in English.
+
+[Watch on YouTube](https://www.youtube.com/watch?v=vDrcRvNSg_A)
+
 ## Builders and recognition
 
 Classic page builders and block-based builders are listed separately. [View supported builders](Builders-English.md).
@@ -187,3 +195,5 @@ Support development through [Ko-fi](https://ko-fi.com/deckerweb), [Buy Me a Coff
 GPL v2 or later. [License](https://github.com/deckerweb/builder-list-pages/blob/main/LICENSE). Includes deckerweb Plugin Library 1.3.0 and deckerweb Updater 2.4.0 by David Decker – DECKERWEB, both GPL-2.0-or-later. The shared changelog renderer originates from [Advanced Scripts QuickNav](https://github.com/deckerweb/advanced-scripts-quicknav), `includes/deckerweb-changelog-v1.php`, by the same author under GPL-2.0-or-later. No premium builder or Admin Cleaner code is included.
 
 The banners and icon use native vector shapes. Banners include Inter lettering converted to paths, linear background gradients and transparency; no raster images, live fonts, SVG filters or external resources. Icons use native shapes and solid fills. PNGs are rendered from those same SVGs. Inter is free for commercial use under SIL Open Font License 1.1; [font license](https://github.com/deckerweb/builder-list-pages/blob/main/assets/Inter-OFL.txt) is included, without font files.
+
+[Subscribe to the newsletter](https://deckerwebplugins.com/newsletter/?source=builder-list-pages&platform=github&lang=en)

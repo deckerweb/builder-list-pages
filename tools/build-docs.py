@@ -69,3 +69,24 @@ text=sidebar.read_text().replace('- [Changelog](Changelog-English)', '- [Support
 sidebar.write_text(text)
 footer=root/'docs/wiki/_Footer.md'
 footer.write_text(footer.read_text()+'\n[Website EN](https://deckerwebplugins.com/en/plugins/builder-list-pages/) · [Website DE](https://deckerwebplugins.com/de/plugins/builder-list-pages/)\n')
+
+# Video walkthrough: preserve the approved cover; GitHub supports linked images, not iframes.
+tour = d['video_tour']
+for lang, name in [('en', 'English'), ('de', 'Deutsch')]:
+ v = tour[lang]
+ for filename in (['README.md', 'docs/wiki/English.md'] if lang == 'en' else ['README-de.md', 'docs/wiki/Deutsch.md', 'docs/wiki/Deutsch-formal.md']):
+  path = root / filename
+  text = path.read_text()
+  preview = tour['preview'] if filename.startswith('README') else 'https://raw.githubusercontent.com/deckerweb/builder-list-pages/main/' + tour['preview']
+  body = f"## {v['heading']}\n\n[![{v['alt']}]({preview})]({tour['watch_url']})\n\n{v['description']}\n\n[{v['link']}]({tour['watch_url']})"
+  if lang == 'de':
+   body += f" · [{v['captions']}]({tour['german_player_url']})"
+  target = '## Builder und Erkennung' if lang == 'de' else '## Builders and recognition'
+  text = text.replace(target, body + '\n\n' + target, 1)
+  if filename.startswith('README'):
+   entry = '- [Builder und Erkennung]' if lang == 'de' else '- [Builders and recognition]'
+   text = text.replace(entry, f"- [{v['heading']}](#{slug(v['heading'])})\n" + entry, 1)
+  newsletter = f"https://deckerwebplugins.com/newsletter/?source=builder-list-pages&platform=github&lang={lang}"
+  text += f"\n[{'Newsletter abonnieren' if lang == 'de' else 'Subscribe to the newsletter'}]({newsletter})\n"
+  path.write_text(text)
+footer.write_text(footer.read_text() + '\n[Newsletter EN](https://deckerwebplugins.com/newsletter/?source=builder-list-pages&platform=github&lang=en) · [Newsletter DE](https://deckerwebplugins.com/newsletter/?source=builder-list-pages&platform=github&lang=de)\n')
